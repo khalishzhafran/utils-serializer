@@ -1,0 +1,9 @@
+{
+  "name": "com.ran-utils.serializer",
+  "version": "1.0.0",
+  "displayName": "Ran Utils - Serializer",
+  "description": "A collection of serializer utilities for Unity.",
+  "unity": "6000.2",
+  "unityRelease": "6f2",
+  "author": "khalishzhafran"
+}
