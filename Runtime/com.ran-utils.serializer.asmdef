@@ -1,7 +1,9 @@
 {
   "name": "com.ran-utils.serializer",
   "rootNamespace": "ran.utilities",
-  "references": [],
+  "references": [
+    "com.ran-utils.extensions"
+  ],
   "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
