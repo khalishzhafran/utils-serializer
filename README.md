@@ -24,7 +24,7 @@ This package provides a set of generic serialization utilities for Unity project
 Serialize a reference to a Unity object by its interface:
 
 ```csharp
-using Litsch.Utilities;
+using ran.utilities;
 
 public class MyComponent : MonoBehaviour, IMyInterface { }
 
@@ -38,7 +38,7 @@ public class Example : MonoBehaviour {
 Serializable key-value pair:
 
 ```csharp
-using Litsch.Utilities;
+using ran.utilities;
 
 var pair = new ObjectPair<string, int>("score", 100);
 ```
@@ -48,7 +48,7 @@ var pair = new ObjectPair<string, int>("score", 100);
 Dictionary-like collection for Unity serialization:
 
 ```csharp
-using Litsch.Utilities;
+using ran.utilities;
 
 public ObjectPairDictionary<string, int> dictionary;
 ```
@@ -58,7 +58,7 @@ public ObjectPairDictionary<string, int> dictionary;
 Ensures uniqueness of a type value:
 
 ```csharp
-using Litsch.Utilities;
+using ran.utilities;
 
 var unique = new UniqueType<string>("PlayerID");
 ```

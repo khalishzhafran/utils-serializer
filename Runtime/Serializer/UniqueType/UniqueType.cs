@@ -1,9 +1,20 @@
-// Author   : Litsch
+// ------------------------------------------------------------------------------
+//  File: UniqueType.cs
+//  Author: Ran
+//  Description: A class to make sure that the type is unique
+//  Created: 2025
+//  
+//  Copyright (c) 2025 Ran.
+//  This script is part of the ran.utilities namespace.
+//  Permission is granted to use, modify, and distribute this file freely
+//  for both personal and commercial projects, provided that this notice
+//  remains intact.
+// ------------------------------------------------------------------------------
 
 using System;
 using UnityEngine;
 
-namespace Litsch.Utilities
+namespace ran.utilities
 {
     /// <summary>
     /// A class to make sure that the type is unique

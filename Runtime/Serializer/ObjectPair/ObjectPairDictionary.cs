@@ -1,4 +1,15 @@
-// Author   : Litsch
+// ------------------------------------------------------------------------------
+//  File: ObjectPairDictionary.cs
+//  Author: Ran
+//  Description: A dictionary-like collection of unique key-value pairs.
+//  Created: 2025
+//  
+//  Copyright (c) 2025 Ran.
+//  This script is part of the ran.utilities namespace.
+//  Permission is granted to use, modify, and distribute this file freely
+//  for both personal and commercial projects, provided that this notice
+//  remains intact.
+// ------------------------------------------------------------------------------
 
 using System;
 using System.Collections.Generic;
@@ -6,7 +17,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using UnityEngine;
 
-namespace Litsch.Utilities
+namespace ran.utilities
 {
     /// <summary>
     /// Represents a dictionary-like collection of unique key-value pairs.

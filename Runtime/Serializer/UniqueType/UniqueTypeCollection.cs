@@ -1,11 +1,22 @@
-// Author   : Litsch
+// ------------------------------------------------------------------------------
+//  File: UniqueTypeCollection.cs
+//  Author: Ran
+//  Description: A collection of unique types.
+//  Created: 2025
+//  
+//  Copyright (c) 2025 Ran.
+//  This script is part of the ran.utilities namespace.
+//  Permission is granted to use, modify, and distribute this file freely
+//  for both personal and commercial projects, provided that this notice
+//  remains intact.
+// ------------------------------------------------------------------------------
 
 using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Litsch.Utilities
+namespace ran.utilities
 {
     /// <summary>
     /// UniqueTypeCollection class to make sure that the type is unique in a collection

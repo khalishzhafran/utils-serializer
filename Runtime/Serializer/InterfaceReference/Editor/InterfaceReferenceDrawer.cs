@@ -1,4 +1,15 @@
-// Author   : Litsch
+// ------------------------------------------------------------------------------
+//  File: InterfaceReferenceDrawer.cs
+//  Author: Ran
+//  Description: Custom property drawer for InterfaceReference.
+//  Created: 2025
+//  
+//  Copyright (c) 2025 Ran.
+//  This script is part of the ran.utilities namespace.
+//  Permission is granted to use, modify, and distribute this file freely
+//  for both personal and commercial projects, provided that this notice
+//  remains intact.
+// ------------------------------------------------------------------------------
 
 #if UNITY_EDITOR
 using System;
@@ -7,9 +18,10 @@ using System.Linq;
 using System.Reflection;
 using UnityEditor;
 using UnityEngine;
+
 using UObject = UnityEngine.Object;
 
-namespace Litsch.Utilities
+namespace ran.utilities
 {
     /// <summary>
     /// 

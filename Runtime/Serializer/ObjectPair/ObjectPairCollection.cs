@@ -1,4 +1,15 @@
-// Author   : Litsch
+// ------------------------------------------------------------------------------
+//  File: ObjectPairCollection.cs
+//  Author: Ran
+//  Description: A collection class to store multiple ObjectPair instances.
+//  Created: 2025
+//  
+//  Copyright (c) 2025 Ran.
+//  This script is part of the ran.utilities namespace.
+//  Permission is granted to use, modify, and distribute this file freely
+//  for both personal and commercial projects, provided that this notice
+//  remains intact.
+// ------------------------------------------------------------------------------
 
 using System;
 using System.Collections;
@@ -6,7 +17,7 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace Litsch.Utilities
+namespace ran.utilities
 {
     /// <summary>
     /// ObjectPairCollection class to store a collection of ObjectPair

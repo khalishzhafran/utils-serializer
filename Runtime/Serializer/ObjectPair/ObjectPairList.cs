@@ -1,9 +1,20 @@
-// Author   : Litsch
+// ------------------------------------------------------------------------------
+//  File: ObjectPairList.cs
+//  Author: Ran
+//  Description: A list of key-value pairs.
+//  Created: 2025
+//  
+//  Copyright (c) 2025 Ran.
+//  This script is part of the ran.utilities namespace.
+//  Permission is granted to use, modify, and distribute this file freely
+//  for both personal and commercial projects, provided that this notice
+//  remains intact.
+// ------------------------------------------------------------------------------
 
 using System;
 using System.Collections.Generic;
 
-namespace Litsch.Utilities
+namespace ran.utilities
 {
     /// <summary>
     /// Represents a list of key-value pairs.
